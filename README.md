@@ -1,32 +1,19 @@
 # Personal Website
 
-This project is my personal website. Project is inspired from React JS Resume Web App Template project.
+Oytun Deniz's personal site — a static, single-page executive bio. No build step, no framework: plain HTML and CSS.
 
-Project Link: https://github.com/tbakerx/react-resume-template#react-js-resume-web-app-template 
+Live at [oytundeniz.com](https://oytundeniz.com).
 
-# Usage
-
-## Clone Repository
-
-```shell
-git clone https://github.com/OytunDeniz/personalwebsite.git
-````
-
-## Install Packages
+## Develop
 
 ```shell
 npm install
-````
-
-Go to project directory and run 
-
-```
-npm start
+npm run dev
 ```
 
-# DEMO
+Serves the site at `http://localhost:5173` via [live-server](https://www.npmjs.com/package/live-server), reloading on file changes.
 
-You can visit https://oytundeniz.com for live version of project
+## Structure
 
-
-
+- `index.html` — page content
+- `css/style.css` — design tokens and styles (light/dark via `prefers-color-scheme`)
